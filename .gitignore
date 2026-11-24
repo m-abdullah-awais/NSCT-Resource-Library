@@ -1,0 +1,8 @@
+temp/
+CLAUDE.md
+AGENTS.md
+.agents
+.claude
+skills-lock.json
+claude-**.bat
+claude-rules.md
