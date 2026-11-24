@@ -312,7 +312,7 @@ The PDFs and guides are licensed under [CC BY-NC-ND 4.0](LICENSE). You may downl
 <div align="center">
 
 <a href="https://www.abdullahawais.com">
-  <img src="https://github.com/m-abdullah-awais.png" width="130" alt="Muhammad Abdullah Awais" />
+  <img src="https://images.weserv.nl/?url=github.com/m-abdullah-awais.png&w=260&h=260&fit=cover&mask=circle&maxage=7d" width="130" alt="Muhammad Abdullah Awais" />
 </a>
 
 ### Muhammad Abdullah Awais
