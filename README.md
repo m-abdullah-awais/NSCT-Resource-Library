@@ -12,6 +12,8 @@
 
 **13,410 MCQs with answers across all 10 NSCT subjects, 3 full mock papers, and sourced guides. Free to download, no signup.**
 
+[![Star this repo](https://img.shields.io/badge/%E2%AD%90%20Star%20this%20repo-F59E0B?style=for-the-badge)](https://github.com/m-abdullah-awais/NSCT-Resource-Library)
+
 [Download PDFs](#download-nsct-mcqs-pdf-by-subject) | [Mock papers](#nsct-mock-papers-sample-paper-pattern) | [Syllabus](#nsct-syllabus-and-weightage) | [FAQ](#nsct-faq) | [Practice online](https://www.nsctprep.dev)
 
 </div>
@@ -335,22 +337,24 @@ The PDFs and guides are licensed under [CC BY-NC-ND 4.0](LICENSE). You may downl
 
 <div align="center">
 
-**Let's connect**
+**Need a website or web app built?** Let's talk.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-abdullahawais.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.abdullahawais.com)
-[![Email](https://img.shields.io/badge/Email-contact%40abdullahawais.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@abdullahawais.com)
+🌐 [www.abdullahawais.com](https://www.abdullahawais.com) &nbsp; | &nbsp; 📧 [contact@abdullahawais.com](mailto:contact@abdullahawais.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-m--abdullah--awais--programmer-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/m-abdullah-awais-programmer)
-[![GitHub](https://img.shields.io/badge/GitHub-m--abdullah--awais-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/m-abdullah-awais)
-[![YouTube](https://img.shields.io/badge/YouTube-%40m__abdullah__awais-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@m_abdullah_awais)
-[![Instagram](https://img.shields.io/badge/Instagram-%40m__abdullah__awais-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/m_abdullah_awais)
-
-**Need a website or web app built?** [Hire me](https://www.abdullahawais.com) or write to [contact@abdullahawais.com](mailto:contact@abdullahawais.com)
+[![Website](https://img.shields.io/badge/Website-009688?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.abdullahawais.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/m-abdullah-awais)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/m-abdullah-awais-programmer)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@m_abdullah_awais)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/m_abdullah_awais)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@abdullahawais.com)
 
 <br />
 
 **[www.nsctprep.dev](https://www.nsctprep.dev)** | Free NSCT practice for every computing student in Pakistan
 
 If this library helped you, a star helps the next student find it.
+
+[![Star this repo](https://img.shields.io/badge/%E2%AD%90%20Star%20this%20repo-F59E0B?style=for-the-badge)](https://github.com/m-abdullah-awais/NSCT-Resource-Library)
+[![Stars](https://img.shields.io/github/stars/m-abdullah-awais/NSCT-Resource-Library?style=for-the-badge&logo=github&label=Stars&color=181717)](https://github.com/m-abdullah-awais/NSCT-Resource-Library/stargazers)
 
 </div>
