@@ -309,22 +309,48 @@ The PDFs and guides are licensed under [CC BY-NC-ND 4.0](LICENSE). You may downl
 
 ## Developer
 
-**Muhammad Abdullah Awais**
-Full Stack Developer
+<div align="center">
 
-Scored in the 96.7th percentile in the NSCT (top 3.3%, April 2026).
+<a href="https://www.abdullahawais.com">
+  <img src="https://github.com/m-abdullah-awais.png" width="130" alt="Muhammad Abdullah Awais" />
+</a>
 
-| | |
-|---|---|
-| Website | [www.abdullahawais.com](https://www.abdullahawais.com) |
-| Email | [contact@abdullahawais.com](mailto:contact@abdullahawais.com) |
-| LinkedIn | [linkedin.com/in/m-abdullah-awais-programmer](https://www.linkedin.com/in/m-abdullah-awais-programmer) |
-| GitHub | [github.com/m-abdullah-awais](https://github.com/m-abdullah-awais) |
-| YouTube | [youtube.com/@m_abdullah_awais](https://www.youtube.com/@m_abdullah_awais) |
-| Instagram | [instagram.com/m_abdullah_awais](https://www.instagram.com/m_abdullah_awais) |
+### Muhammad Abdullah Awais
+
+**Full Stack Developer**
+
+<a href="https://www.abdullahawais.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=560&lines=I+sat+the+NSCT+and+scored+in+the+top+3.3%25;Then+I+built+NSCT+Prep+for+every+student;26%2C342+MCQs.+149+topics.+Free%2C+no+signup." alt="I sat the NSCT and scored in the top 3.3%, then built NSCT Prep for every student" />
+</a>
+
+<br />
+
+![NSCT percentile](https://img.shields.io/badge/NSCT%20April%202026-96.7th%20percentile-16A34A?style=for-the-badge)
+![Top](https://img.shields.io/badge/Rank-Top%203.3%25-F59E0B?style=for-the-badge)
+![Built](https://img.shields.io/badge/Built-NSCT%20Prep-2563EB?style=for-the-badge)
+
+</div>
+
+> I sat the first NSCT in April 2026 and scored in the 96.7th percentile. I built [NSCT Prep](https://www.nsctprep.dev) and this library so every computing student in Pakistan can practise for free.
 
 <div align="center">
 
+**Let's connect**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-abdullahawais.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.abdullahawais.com)
+[![Email](https://img.shields.io/badge/Email-contact%40abdullahawais.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@abdullahawais.com)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-m--abdullah--awais--programmer-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/m-abdullah-awais-programmer)
+[![GitHub](https://img.shields.io/badge/GitHub-m--abdullah--awais-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/m-abdullah-awais)
+[![YouTube](https://img.shields.io/badge/YouTube-%40m__abdullah__awais-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@m_abdullah_awais)
+[![Instagram](https://img.shields.io/badge/Instagram-%40m__abdullah__awais-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/m_abdullah_awais)
+
+**Need a website or web app built?** [Hire me](https://www.abdullahawais.com) or write to [contact@abdullahawais.com](mailto:contact@abdullahawais.com)
+
+<br />
+
 **[www.nsctprep.dev](https://www.nsctprep.dev)** | Free NSCT practice for every computing student in Pakistan
+
+If this library helped you, a star helps the next student find it.
 
 </div>
