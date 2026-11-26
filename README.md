@@ -91,7 +91,9 @@ Three full-length practice papers of 100 MCQs each, split across the 10 subjects
 
 > **About NSCT past papers:** these are practice papers written by NSCT Prep, not official HEC papers. As far as we could find, HEC has not published an official NSCT past paper or sample paper. The NSCT was first held in April 2026, so any site offering "5 years of NSCT past papers" is not offering real ones. Read more in the [NSCT past papers guide](guides/nsct-past-papers.md).
 
-More: [NSCT sample paper](https://www.nsctprep.dev/nsct-sample-paper) and [NSCT past papers](https://www.nsctprep.dev/nsct-past-papers) on NSCT Prep.
+**New: [NSCT past paper questions (April 2026) with answers](https://www.nsctprep.dev/nsct-past-papers).** 88 questions reported online from the April 2026 test, rewritten with checked answers and explanations, by subject. Reported, not official.
+
+More: [NSCT sample paper](https://www.nsctprep.dev/nsct-sample-paper) on NSCT Prep.
 
 ---
 
@@ -136,7 +138,7 @@ Short, sourced guides that answer the questions students search for most. Every 
 | [NSCT test pattern](guides/nsct-test-pattern.md) | Number of questions, duration, question levels, negative marking |
 | [NSCT 2027 test date and registration](guides/nsct-2027-test-date-registration.md) | Dates, eligibility, whether it is mandatory, how to register |
 | [NSCT result and passing marks](guides/nsct-result-passing-marks.md) | How to check your result, grades, passing marks, certificate |
-| [NSCT past papers](guides/nsct-past-papers.md) | What exists, what does not, and what to practise instead |
+| [NSCT past papers](guides/nsct-past-papers.md) | What exists, the questions reported from April 2026, and what to practise |
 | [NSCT preparation plan](guides/nsct-preparation-plan.md) | A week-by-week plan built on the weightage |
 
 ---
@@ -194,7 +196,7 @@ Third-party sites say there is no negative marking, but no HEC source confirms i
 <details>
 <summary><b>Where can I get NSCT past papers with answers in PDF?</b></summary>
 
-As far as we could find, HEC has not published an official NSCT past paper. This repo gives you three [mock papers](#nsct-mock-papers-sample-paper-pattern) with answer keys and 13,410 practice MCQs with answers instead.
+As far as we could find, HEC has not published an official NSCT past paper. The questions reported online from the April 2026 test are collected, with checked answers and explanations, on the [NSCT past papers page](https://www.nsctprep.dev/nsct-past-papers) (reported, not official). This repo also gives you three [mock papers](#nsct-mock-papers-sample-paper-pattern) with answer keys and 13,410 practice MCQs with answers.
 </details>
 
 <details>

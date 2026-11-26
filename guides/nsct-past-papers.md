@@ -1,8 +1,8 @@
 # NSCT Past Papers with Answers (PDF): What Exists and What to Use
 
-Students search for "NSCT past papers with answers pdf" more than almost anything else. Here is the honest answer, and the free papers you can use instead.
+Students search for "NSCT past papers with answers pdf" more than almost anything else. Here is the honest answer, the questions reported from the April 2026 test, and the free papers you can use alongside them.
 
-Last checked: 24 November 2026. [Back to the main page](../README.md)
+Last checked: 26 November 2026. [Back to the main page](../README.md)
 
 ## Are there official NSCT past papers?
 
@@ -10,7 +10,17 @@ Last checked: 24 November 2026. [Back to the main page](../README.md)
 
 The NSCT was held for the first time on 4 and 5 April 2026. So there is only one past sitting, and any website offering "5 years of NSCT past papers" cannot be offering real ones. A paper shared online as "the April 2026 paper" is not an official release, so it can at best be questions recalled from memory.
 
-## What to practise instead
+## Questions reported from the April 2026 NSCT
+
+**Status: reported, not official.** After the April 2026 test, some prep sites published questions they present as that paper. NSCT Prep collected them on 26 November 2026, removed duplicates and broken items, rewrote each question in its own words, checked every answer and added an explanation.
+
+- **88 questions with answers**, grouped by subject: **[NSCT past paper questions (April 2026) with answers](https://www.nsctprep.dev/nsct-past-papers)**
+- 9 of the answers or questions circulating online were wrong. Each is marked "Corrected" on the page, with the fix explained under the answer.
+- The page lists its sources and says how each question was prepared.
+
+Treat these as practice, not a leak. Some may be worded differently from the real test, and some may not have been on it at all. The set also does not follow the test's weightage, so use the full mock papers below to cover every subject.
+
+## Full mock papers to practise with
 
 These three mock papers follow the reported NSCT pattern: 100 MCQs, split across the 10 subjects by weightage, with the answer key at the end. No question is repeated between papers.
 
@@ -51,7 +61,7 @@ Within each subject the questions run from easy to hard.
 
 - All 10 subjects in one file: [13,410 MCQs with answers](../complete-mcq-bank/nsct-all-subjects-mcqs-with-answers.pdf)
 - Subject-wise PDFs: see the [download table](../README.md#download-nsct-mcqs-pdf-by-subject)
-- More on this topic: **[NSCT past papers on NSCT Prep](https://www.nsctprep.dev/nsct-past-papers)** and the [NSCT sample paper](https://www.nsctprep.dev/nsct-sample-paper)
+- More on this topic: **[NSCT past paper questions with answers on NSCT Prep](https://www.nsctprep.dev/nsct-past-papers)** and the [NSCT sample paper](https://www.nsctprep.dev/nsct-sample-paper)
 - Related: [NSCT test pattern](nsct-test-pattern.md)
 
 ## Sources
